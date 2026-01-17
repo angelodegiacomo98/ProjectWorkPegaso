@@ -1,0 +1,2384 @@
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    min-height: 100vh;
+    background-color: #f8fafc;
+}
+
+/* Legacy menu styles (for backward compatibility) */
+.menu{
+    border-right: 1px solid #e2e8f0;
+    width: 260px;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 100;
+    transition: all 0.3s ease;
+}
+
+/* New semantic navigation styles */
+.admin-nav {
+    width: 260px;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 100;
+    border-right: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-header {
+    padding: 20px 15px;
+    border-bottom: 1px solid #e2e8f0;
+    background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+    text-align: center;
+}
+
+.nav-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.nav-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.nav-user-info {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.nav-username {
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 16px;
+}
+
+.nav-email {
+    color: #64748b;
+    font-size: 12px;
+    word-break: break-all;
+}
+
+.nav-toggle {
+    display: none;
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 200;
+    background: var(--primarycolor);
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.3);
+}
+
+.nav-toggle span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: white;
+    margin: 5px 0;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.nav-menu {
+    list-style: none;
+    margin: 0;
+    padding: 10px 0;
+    flex: 1;
+}
+
+.nav-item {
+    margin: 2px 0;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    color: #3b3b3b;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    transition: all 0.2s ease;
+    background-position: 20px center;
+    background-repeat: no-repeat;
+    background-size: 20px;
+}
+
+.nav-link span {
+    margin-left: 35px;
+}
+
+.nav-link:hover {
+    background-color: var(--btnice);
+    color: var(--primarycolor);
+}
+
+.nav-item.active .nav-link {
+    color: var(--primarycolor);
+    border-right: 4px solid var(--primarycolor);
+    background-color: rgba(16, 185, 129, 0.05);
+}
+
+.dash-body{
+    flex: 1;
+    min-height: 100vh;
+    margin-left: 260px;
+    padding: 20px;
+    background-color: #f8fafc;
+    overflow-x: auto;
+}
+
+.menu-container{
+    width: 100%;
+    border-spacing: 0;
+}
+
+.profile-title{
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 18px;
+    margin: 0;
+    text-align: left;
+    padding-left: 8%;
+}
+
+.profile-subtitle{
+    font-weight: 400;
+    color: #64748b;
+    font-size: 13px;
+    margin: 0;
+    text-align: left;
+    padding-left: 8%;
+    word-break: break-all;
+}
+
+.logout-btn{
+    margin-top: 10px;
+    width: auto;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.profile-container{
+    border-bottom: 1px solid #e2e8f0;
+    padding-top: 25px;
+    padding-bottom: 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+}
+
+.heading-main12{
+    font-weight: 600;
+    font-size: 24px;
+    color: #1e293b;
+}
+
+.heading-sub12{
+    font-weight: 500;
+    font-size: 18px;
+    text-align: right;
+    color: #475569;
+}
+
+.header-search{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.header-searchbar{
+    width: 75%;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.add-doc-form-container{
+    padding: 30px;
+    margin-top: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Dashboard cards styling */
+.dashbord-tables {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Tablet styles */
+@media screen and (max-width: 1024px) {
+    .menu,
+    .admin-nav {
+        width: 220px;
+    }
+    
+    .dash-body {
+        margin-left: 220px;
+        padding: 15px;
+    }
+    
+    .heading-main12 {
+        font-size: 20px;
+    }
+    
+    .profile-title,
+    .nav-username {
+        font-size: 15px;
+    }
+    
+    .nav-link {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+}
+
+/* Mobile styles */
+@media screen and (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    
+    /* Toggle button mobile */
+    .nav-toggle {
+        display: block;
+        position: fixed;
+        top: 12px;
+        right: 12px;
+        z-index: 200;
+    }
+    
+    /* New semantic nav mobile styles */
+    .admin-nav {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+        flex-direction: column;
+        border-right: none;
+        border-bottom: 2px solid #e2e8f0;
+        padding-top: 0;
+    }
+    
+    .admin-nav .nav-header {
+        display: flex;
+        width: 100%;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 12px 15px;
+        padding-right: 60px;
+        gap: 15px;
+        background: linear-gradient(135deg, var(--primarycolor) 0%, #059669 100%);
+    }
+    
+    .admin-nav .nav-profile {
+        margin-bottom: 0;
+        flex: 1;
+    }
+    
+    .admin-nav .nav-avatar {
+        width: 40px;
+        height: 40px;
+        border: 2px solid rgba(255,255,255,0.3);
+    }
+    
+    .admin-nav .nav-username {
+        font-size: 14px;
+        color: white;
+        font-weight: 600;
+    }
+    
+    .admin-nav .nav-email {
+        font-size: 11px;
+        color: rgba(255,255,255,0.8);
+    }
+    
+    .admin-nav .logout-btn {
+        font-size: 12px;
+        padding: 8px 16px;
+        margin: 0;
+        background: rgba(255,255,255,0.2);
+        color: white;
+        border: 1px solid rgba(255,255,255,0.3);
+        border-radius: 20px;
+        white-space: nowrap;
+    }
+    
+    .admin-nav .logout-btn:hover {
+        background: rgba(255,255,255,0.3);
+    }
+    
+    .admin-nav .nav-menu {
+        display: none;
+        width: 100%;
+        padding: 10px;
+        background: #f8fafc;
+        border-top: 1px solid #e2e8f0;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+    }
+    
+    .admin-nav .nav-menu.open,
+    .admin-nav.open .nav-menu {
+        display: flex;
+    }
+    
+    .admin-nav .nav-item {
+        flex: 0 0 auto;
+    }
+    
+    .admin-nav .nav-item.active .nav-link,
+    .admin-nav .nav-link.active {
+        border-right: none;
+        border-radius: 8px;
+        background-color: var(--primarycolor);
+        color: white;
+    }
+    
+    .admin-nav .nav-link {
+        padding: 10px 14px;
+        font-size: 13px;
+        border-radius: 8px;
+        background-color: white;
+        background-position: 10px center;
+        background-size: 16px;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        transition: all 0.2s ease;
+    }
+    
+    .admin-nav .nav-link:hover {
+        background-color: #ecfdf5;
+        transform: translateY(-1px);
+    }
+    
+    .admin-nav .nav-link span {
+        margin-left: 24px;
+    }
+    
+    /* Legacy menu mobile styles - ALWAYS VISIBLE */
+    .menu {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+        height: auto;
+        border-right: none;
+        border-bottom: 2px solid #e2e8f0;
+        overflow-x: auto;
+    }
+    
+    .menu-container,
+    .menu-container > tbody {
+        display: block;
+        width: 100%;
+    }
+    
+    .menu-container > tbody > tr:first-child {
+        display: block;
+        padding: 10px;
+        border-bottom: 1px solid #e2e8f0;
+    }
+    
+    .menu-container > tbody > tr:first-child > td {
+        display: block;
+        padding: 5px !important;
+    }
+    
+    .menu-container > tbody > tr.menu-row {
+        display: inline-block;
+        width: auto;
+    }
+    
+    .menu-container > tbody > tr.menu-row > td {
+        display: block;
+        padding: 8px 12px !important;
+        border-radius: 6px;
+        margin: 3px;
+    }
+    
+    .profile-container,
+    .profile-container > tbody,
+    .profile-container > tbody > tr {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        width: 100%;
+    }
+    
+    .profile-container > tbody > tr:first-child {
+        display: flex;
+        align-items: center;
+        flex: 1;
+    }
+    
+    .profile-container > tbody > tr:first-child > td:first-child {
+        width: 45px !important;
+        padding: 5px !important;
+    }
+    
+    .profile-container > tbody > tr:first-child > td:first-child img {
+        width: 40px !important;
+        height: 40px;
+    }
+    
+    .profile-container > tbody > tr:last-child {
+        display: flex;
+        margin-left: auto;
+    }
+    
+    .profile-title {
+        font-size: 14px;
+        padding-left: 5px;
+    }
+    
+    .profile-subtitle {
+        font-size: 11px;
+        padding-left: 5px;
+    }
+    
+    .menu-btn {
+        padding: 8px 12px !important;
+        font-size: 13px;
+        white-space: nowrap;
+        background-position: 8px 50% !important;
+        background-size: 16px;
+    }
+    
+    .menu-text {
+        font-size: 12px;
+        padding-left: 25px;
+    }
+    
+    .dash-body {
+        margin-left: 0;
+        padding: 15px;
+        width: 100%;
+    }
+    
+    .heading-main12 {
+        font-size: 18px;
+    }
+    
+    .heading-sub12 {
+        font-size: 14px;
+        text-align: left;
+    }
+    
+    .sub-table {
+        overflow-x: auto;
+        display: block;
+    }
+    
+    .filter-container {
+        width: 100% !important;
+        overflow-x: auto;
+    }
+    
+    .filter-container tr {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+    }
+    
+    .filter-container td {
+        width: auto !important;
+        flex: 1;
+        min-width: 100px;
+    }
+    
+    .popup {
+        width: 95% !important;
+        margin: 20px auto;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+    
+    .btn {
+        font-size: 13px;
+        padding: 8px 15px;
+    }
+    
+    .header-searchbar {
+        width: 100%;
+        min-width: 200px;
+    }
+    
+    .header-search {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .doctor-header, .patient-header {
+        background-size: cover;
+        padding: 15px;
+    }
+    
+    .h1-search {
+        font-size: 18px;
+    }
+    
+    .search-items {
+        flex-direction: column;
+        padding: 15px;
+    }
+    
+    .dashboard-items {
+        margin-bottom: 15px;
+    }
+    
+    .add-doc-form-container {
+        padding: 15px;
+    }
+    
+    .input-text {
+        font-size: 14px;
+    }
+}
+
+/* Small mobile styles */
+@media screen and (max-width: 480px) {
+    .dash-body {
+        padding: 10px;
+    }
+    
+    .heading-main12 {
+        font-size: 16px;
+    }
+    
+    .btn {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+    
+    .table-headin {
+        font-size: 12px;
+        padding: 8px;
+    }
+    
+    .popup {
+        padding: 15px;
+    }
+    
+    .popup h2 {
+        font-size: 18px;
+    }
+    
+    .menu-text {
+        font-size: 11px;
+        padding-left: 20px;
+    }
+    
+    .menu-btn {
+        padding: 6px 10px !important;
+        margin: 2px;
+    }
+    
+    .profile-title,
+    .nav-username {
+        font-size: 12px;
+    }
+    
+    .profile-subtitle,
+    .nav-email {
+        font-size: 10px;
+    }
+    
+    .logout-btn {
+        font-size: 11px;
+        padding: 6px 12px;
+    }
+    
+    .nav-link {
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+    
+    .nav-link span {
+        margin-left: 22px;
+    }
+    
+    .nav-avatar {
+        width: 35px;
+        height: 35px;
+    }
+}
+
+/* Schedule sorting buttons responsive */
+.sort-controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.sort-btn {
+    padding: 8px 15px;
+    font-size: 13px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* Schedule header responsive */
+.schedule-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 45px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+@media screen and (max-width: 992px) {
+    .schedule-header {
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 0 20px;
+    }
+    
+    .sort-controls {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .sort-controls {
+        gap: 5px;
+    }
+    
+    .sort-btn {
+        padding: 6px 10px;
+        font-size: 11px;
+    }
+    
+    .sort-controls > span {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .schedule-header {
+        margin: 0 10px;
+    }
+    
+    .sort-btn {
+        padding: 5px 8px;
+        font-size: 10px;
+        flex: 1;
+        text-align: center;
+    }
+    
+    .sort-controls {
+        width: 100%;
+    }
+    
+    .sort-controls > span {
+        font-size: 12px;
+    }
+}
+
+/* Improved table styling */
+table {
+    border-collapse: collapse;
+}
+
+/* Mobile-first schedule page responsive */
+@media screen and (max-width: 768px) {
+    .dash-body table[width="100%"] > tbody > tr:first-child {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+    }
+    
+    .dash-body table[width="100%"] > tbody > tr:first-child > td {
+        width: auto !important;
+    }
+    
+    .dash-body table[width="100%"] > tbody > tr:first-child > td:first-child {
+        order: 3;
+        width: 100% !important;
+    }
+    
+    .dash-body table[width="100%"] > tbody > tr:first-child > td:nth-child(2) {
+        order: 1;
+        flex: 1;
+    }
+    
+    .dash-body table[width="100%"] > tbody > tr:first-child > td:nth-child(3),
+    .dash-body table[width="100%"] > tbody > tr:first-child > td:nth-child(4) {
+        order: 2;
+    }
+    
+    .header-search {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .header-searchbar {
+        width: 100% !important;
+        min-width: unset !important;
+    }
+    
+    .btn-icon-back {
+        width: 100% !important;
+        margin-left: 0 !important;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .popup td[colspan="2"] {
+        display: block;
+        width: 100% !important;
+    }
+    
+    .popup table {
+        display: block;
+    }
+    
+    .popup tr {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .popup .btn {
+        flex: 1;
+        min-width: 80px;
+        text-align: center;
+    }
+}
+
+/* Card hover effects */
+.dashboard-items:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(16, 185, 129, 0.15);
+    transition: all 0.3s ease;
+}
+
+/* Better scrollbar for tables */
+.abc::-webkit-scrollbar {
+    height: 6px;
+}
+
+.abc::-webkit-scrollbar-thumb {
+    background: var(--primarycolor);
+    border-radius: 3px;
+}
+
+/* Animation improvements */
+.menu-row {
+    transition: background-color 0.2s ease;
+}
+
+.menu-row:hover {
+    background-color: #f0fdf4;
+}
+
+/* ========================================
+   GLOBAL MOBILE RESPONSIVE STYLES
+   ======================================== */
+
+/* Session/Appointment cards responsive */
+.session-card, .appointment-card, .doctor-card {
+    transition: all 0.3s ease;
+}
+
+@media screen and (max-width: 992px) {
+    /* Main content area */
+    .dash-body > table {
+        display: block;
+        width: 100%;
+    }
+    
+    .dash-body > table > tbody > tr {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px 0;
+    }
+    
+    .dash-body > table > tbody > tr > td {
+        flex: 1;
+        min-width: 0;
+    }
+    
+    /* Popup tables responsive */
+    .popup table {
+        width: 100% !important;
+    }
+    
+    .popup table td {
+        display: block;
+        width: 100% !important;
+        padding: 8px 0 !important;
+    }
+    
+    .popup table tr {
+        display: block;
+        margin-bottom: 10px;
+    }
+    
+    /* Form inputs in popup */
+    .popup .input-text,
+    .popup select,
+    .popup textarea {
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+    
+    /* Cards grid */
+    .abc.scroll {
+        padding: 10px;
+    }
+    
+    /* Doctor/Patient list cards */
+    .sub-table tr {
+        display: block;
+        margin-bottom: 15px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        padding: 15px;
+    }
+    
+    .sub-table td {
+        display: block;
+        width: 100% !important;
+        padding: 5px 0 !important;
+        border: none !important;
+    }
+    
+    /* Button groups */
+    .sub-table td:last-child {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 10px;
+    }
+    
+    .sub-table td:last-child .btn,
+    .sub-table td:last-child .login-btn {
+        flex: 1;
+        min-width: 100px;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    /* Header row with search and date */
+    .dash-body > table > tbody > tr:first-child {
+        flex-direction: column;
+    }
+    
+    .dash-body > table > tbody > tr:first-child > td {
+        width: 100% !important;
+        text-align: left !important;
+    }
+    
+    /* Search form */
+    .header-search {
+        width: 100%;
+    }
+    
+    .header-search input[type="search"] {
+        width: 100% !important;
+        margin-bottom: 10px;
+    }
+    
+    .header-search input[type="Submit"] {
+        width: 100%;
+    }
+    
+    /* Back button */
+    .btn-icon-back {
+        width: 100% !important;
+        margin: 0 0 10px 0 !important;
+    }
+    
+    /* Date display */
+    .heading-sub12 {
+        font-size: 14px;
+    }
+    
+    /* Table headers */
+    .table-headin {
+        font-size: 11px;
+        padding: 8px 5px;
+    }
+    
+    /* Buttons smaller */
+    .btn, .login-btn {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+    
+    /* Stats cards stack */
+    .invoice-stats,
+    .stats-row {
+        flex-direction: column;
+    }
+    
+    .stat-card {
+        width: 100%;
+    }
+    
+    /* Invoice table responsive */
+    .invoice-table {
+        display: block;
+        overflow-x: auto;
+    }
+    
+    .invoice-table thead {
+        display: none;
+    }
+    
+    .invoice-table tbody tr {
+        display: block;
+        margin-bottom: 15px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        padding: 15px;
+    }
+    
+    .invoice-table tbody td {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 0 !important;
+        border-bottom: 1px solid #f3f4f6;
+    }
+    
+    .invoice-table tbody td:last-child {
+        border-bottom: none;
+    }
+    
+    .invoice-table tbody td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #374151;
+        margin-right: 10px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    /* Very small screens */
+    .dash-body {
+        padding: 10px 5px;
+    }
+    
+    .heading-main12 {
+        font-size: 16px;
+        margin-left: 10px !important;
+    }
+    
+    .schedule-header {
+        margin: 0 10px;
+        gap: 10px;
+    }
+    
+    /* Popup modal */
+    .popup {
+        width: 98% !important;
+        padding: 15px;
+        margin: 10px auto;
+    }
+    
+    .popup h2 {
+        font-size: 18px;
+    }
+    
+    /* Form elements */
+    .input-text {
+        font-size: 14px;
+        padding: 10px;
+    }
+    
+    /* Navigation compact */
+    .nav-link {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+    
+    .nav-link span {
+        margin-left: 28px;
+    }
+    
+    /* Cards more compact */
+    .sub-table tr {
+        padding: 12px;
+    }
+    
+    /* All buttons full width */
+    .btn, .login-btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin: 5px 0;
+    }
+    
+    /* Settings page */
+    .add-doc-form-container {
+        padding: 10px;
+    }
+    
+    .add-doc-form-container td {
+        display: block;
+        width: 100% !important;
+        padding: 5px 0 !important;
+    }
+    
+    /* Filter/search area */
+    .filter-container td {
+        width: 100% !important;
+        min-width: unset;
+    }
+}
+
+/* Touch-friendly elements */
+@media (hover: none) and (pointer: coarse) {
+    .btn, .login-btn, .nav-link {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .input-text, select, textarea {
+        min-height: 44px;
+        font-size: 16px; /* Prevent zoom on iOS */
+    }
+}
+
+/* ========================================
+   UNIFIED PATIENT PAGE STYLES
+   ======================================== */
+
+.patient-page {
+    padding: 20px 30px;
+    animation: transitionIn-Y-bottom 0.4s ease-out;
+}
+
+.patient-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.patient-page .page-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+.patient-page .date-badge {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.patient-page .date-badge .date-icon {
+    width: 40px;
+    height: 40px;
+    background: #D1FAE5;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.patient-page .date-badge .date-icon img {
+    width: 22px;
+    height: 22px;
+}
+
+.patient-page .date-badge .date-label {
+    font-size: 12px;
+    color: #64748b;
+    margin: 0 0 2px 0;
+}
+
+.patient-page .date-badge .date-value {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0;
+}
+
+.patient-page .search-card {
+    background: linear-gradient(135deg, var(--primarycolor) 0%, #059669 100%);
+    border-radius: 16px;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    position: relative;
+    overflow: hidden;
+}
+
+.patient-page .search-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.patient-page .search-card h2 {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 15px 0;
+    position: relative;
+    z-index: 1;
+}
+
+.patient-page .search-form {
+    display: flex;
+    gap: 12px;
+    position: relative;
+    z-index: 1;
+}
+
+.patient-page .search-form .search-input {
+    flex: 1;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    background: white;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.patient-page .search-form .search-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+.patient-page .search-form .search-btn {
+    padding: 14px 28px;
+    background: white;
+    color: var(--primarycolor);
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.patient-page .search-form .search-btn:hover {
+    background: #D1FAE5;
+    transform: translateY(-1px);
+}
+
+.patient-page .content-card {
+    background: white;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+}
+
+.patient-page .content-card .section-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0 0 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.patient-page .content-card .count-badge {
+    background: #D1FAE5;
+    color: #059669;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.patient-page .dashboard-items.search-items {
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.patient-page .dashboard-items.search-items .h1-search {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+    line-height: 1.4;
+}
+
+.patient-page .dashboard-items.search-items .h3-search {
+    font-size: 13px;
+    color: #4b5563;
+    margin-top: 5px;
+}
+
+.patient-page .dashboard-items.search-items .h4-search {
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 8px;
+}
+
+.patient-page .sub-table td {
+    width: 25%;
+    min-width: 250px;
+    vertical-align: top;
+    padding: 10px;
+}
+
+/* ========================================
+   ADMIN & DOCTOR PAGE UNIFIED LAYOUT
+   ======================================== */
+
+.admin-page,
+.doctor-page {
+    padding: 25px;
+}
+
+.admin-page .page-header,
+.doctor-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.admin-page .page-title,
+.doctor-page .page-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1f2937;
+    margin: 0;
+}
+
+.admin-page .date-badge,
+.doctor-page .date-badge {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.admin-page .date-badge .date-icon,
+.doctor-page .date-badge .date-icon {
+    width: 40px;
+    height: 40px;
+    background: #D1FAE5;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.admin-page .date-badge .date-icon img,
+.doctor-page .date-badge .date-icon img {
+    width: 22px;
+    height: 22px;
+}
+
+.admin-page .date-badge .date-label,
+.doctor-page .date-badge .date-label {
+    font-size: 12px;
+    color: #64748b;
+    margin: 0 0 2px 0;
+}
+
+.admin-page .date-badge .date-value,
+.doctor-page .date-badge .date-value {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0;
+}
+
+.admin-page .search-card,
+.doctor-page .search-card {
+    background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+}
+
+.admin-page .search-card h2,
+.doctor-page .search-card h2 {
+    color: white;
+    font-size: 18px;
+    margin: 0 0 15px 0;
+    font-weight: 600;
+}
+
+.admin-page .search-form,
+.doctor-page .search-form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.admin-page .search-form .search-input,
+.doctor-page .search-form .search-input {
+    flex: 1;
+    min-width: 200px;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+.admin-page .search-form .search-btn,
+.doctor-page .search-form .search-btn {
+    background: white;
+    color: #059669;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.admin-page .search-form .search-btn:hover,
+.doctor-page .search-form .search-btn:hover {
+    background: #f0fdf4;
+    transform: translateY(-1px);
+}
+
+.admin-page .content-card,
+.doctor-page .content-card {
+    background: white;
+    padding: 20px 25px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.admin-page .section-title,
+.doctor-page .section-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-page .count-badge,
+.doctor-page .count-badge {
+    background: #D1FAE5;
+    color: #059669;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.admin-page .action-bar,
+.doctor-page .action-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.admin-page .btn-add,
+.doctor-page .btn-add {
+    background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+    text-decoration: none;
+}
+
+.admin-page .btn-add:hover,
+.doctor-page .btn-add:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+/* Responsive for admin/doctor pages */
+@media screen and (max-width: 768px) {
+    .admin-page,
+    .doctor-page {
+        padding: 15px;
+    }
+    
+    .admin-page .page-header,
+    .doctor-page .page-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+    
+    .admin-page .page-title,
+    .doctor-page .page-title {
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    .admin-page .date-badge,
+    .doctor-page .date-badge {
+        justify-content: center;
+    }
+    
+    .admin-page .search-card,
+    .doctor-page .search-card {
+        padding: 20px;
+    }
+    
+    .admin-page .search-form,
+    .doctor-page .search-form {
+        flex-direction: column;
+    }
+    
+    .admin-page .search-form .search-input,
+    .doctor-page .search-form .search-input,
+    .admin-page .search-form .search-btn,
+    .doctor-page .search-form .search-btn {
+        width: 100%;
+    }
+    
+    .admin-page .action-bar,
+    .doctor-page .action-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .admin-page .btn-add,
+    .doctor-page .btn-add {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Patient page responsive */
+@media screen and (max-width: 768px) {
+    .patient-page {
+        padding: 15px;
+    }
+    
+    .patient-page .page-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+    
+    .patient-page .page-title {
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    .patient-page .date-badge {
+        justify-content: center;
+        padding: 10px 15px;
+    }
+    
+    .patient-page .search-card {
+        padding: 20px;
+        border-radius: 12px;
+    }
+    
+    .patient-page .search-card h2 {
+        font-size: 16px;
+        text-align: center;
+    }
+    
+    .patient-page .search-form {
+        flex-direction: column;
+    }
+    
+    .patient-page .search-form .search-input,
+    .patient-page .search-form .search-btn {
+        width: 100%;
+        max-width: none !important;
+    }
+    
+    .patient-page .content-card {
+        padding: 15px;
+        border-radius: 12px;
+    }
+    
+    .patient-page .content-card .section-title {
+        font-size: 16px;
+        flex-wrap: wrap;
+    }
+    
+    .patient-page .sort-controls {
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .patient-page {
+        padding: 10px;
+    }
+    
+    .patient-page .page-title {
+        font-size: 18px;
+    }
+    
+    .patient-page .date-badge {
+        padding: 8px 12px;
+    }
+    
+    .patient-page .date-badge .date-icon {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .patient-page .search-card {
+        padding: 15px;
+    }
+    
+    .patient-page .search-form .search-input {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+    
+    .patient-page .search-form .search-btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+
+/* ========================================
+   PATIENT PAGES MOBILE OPTIMIZATION
+   ======================================== */
+
+@media screen and (max-width: 768px) {
+    /* Header row restructure */
+    .dash-body > table[width="100%"] > tbody > tr:first-child {
+        display: flex !important;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .dash-body > table[width="100%"] > tbody > tr:first-child > td {
+        width: 100% !important;
+        display: block;
+    }
+    
+    /* Hide calendar icon on mobile */
+    .dash-body > table[width="100%"] > tbody > tr:first-child > td:last-child {
+        display: none;
+    }
+    
+    /* Date display compact */
+    .dash-body > table[width="100%"] > tbody > tr:first-child > td[width="15%"] {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background: linear-gradient(135deg, var(--primarycolor), #059669);
+        padding: 12px 15px;
+        border-radius: 10px;
+        color: white;
+    }
+    
+    .dash-body > table[width="100%"] > tbody > tr:first-child > td[width="15%"] p {
+        color: white !important;
+        margin: 0;
+    }
+    
+    .dash-body > table[width="100%"] > tbody > tr:first-child > td[width="15%"] p:first-child {
+        font-size: 12px;
+        opacity: 0.8;
+    }
+    
+    /* Page title */
+    .dash-body td > p[style*="font-size: 23px"] {
+        font-size: 18px !important;
+        padding-left: 0 !important;
+        margin: 10px 0 !important;
+    }
+    
+    /* Back button */
+    .dash-body td[width="13%"] {
+        width: 100% !important;
+    }
+    
+    .dash-body .btn-icon-back {
+        width: 100% !important;
+        margin-left: 0 !important;
+    }
+    
+    /* Search form mobile */
+    .header-search {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+    
+    .header-searchbar {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+    
+    .header-search input[type="Submit"],
+    .header-search .btn {
+        width: 100%;
+    }
+    
+    /* Section headings */
+    .heading-main12 {
+        margin-left: 15px !important;
+        font-size: 16px !important;
+    }
+    
+    /* Doctor cards grid */
+    .abc.scroll {
+        display: grid !important;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .abc.scroll .sub-table {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+    
+    /* Doctor card styling */
+    .doc-info-card,
+    .sub-table {
+        border-radius: 12px;
+        overflow: hidden;
+    }
+    
+    .sub-table tr {
+        display: flex;
+        flex-direction: column;
+        background: white;
+        border-radius: 12px;
+        padding: 15px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        margin-bottom: 15px;
+    }
+    
+    .sub-table td {
+        width: 100% !important;
+        padding: 8px 0 !important;
+        border: none !important;
+        text-align: left !important;
+    }
+    
+    /* Action buttons in cards */
+    .sub-table td:last-child {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding-top: 15px !important;
+        border-top: 1px solid #e5e7eb !important;
+        margin-top: 10px;
+    }
+    
+    .sub-table td:last-child .btn,
+    .sub-table td:last-child .login-btn {
+        flex: 1;
+        min-width: calc(50% - 5px);
+        text-align: center;
+        padding: 10px 15px;
+    }
+    
+    /* Status badges */
+    .status-btn,
+    .status-btn1,
+    .status-btn3 {
+        display: inline-block;
+        padding: 6px 12px;
+        font-size: 11px;
+        border-radius: 20px;
+    }
+    
+    /* Invoice stats cards */
+    .invoice-stats {
+        margin: 15px !important;
+        gap: 10px !important;
+    }
+    
+    .stat-card {
+        padding: 15px !important;
+        min-width: unset !important;
+    }
+    
+    .stat-card .stat-value {
+        font-size: 24px !important;
+    }
+    
+    .stat-card .stat-label {
+        font-size: 12px !important;
+    }
+    
+    /* Filter selects */
+    .filter-container select,
+    .filter-container .input-text {
+        width: 100% !important;
+        margin-bottom: 10px;
+    }
+    
+    /* Settings page profile */
+    .filter-container td[width="20%"],
+    .filter-container td[width="40%"],
+    .filter-container td[width="80%"] {
+        width: 100% !important;
+        display: block;
+        text-align: center;
+    }
+    
+    .filter-container img[width="200px"] {
+        width: 120px !important;
+        height: 120px !important;
+        margin: 0 auto 15px;
+        display: block;
+    }
+    
+    /* Profile info text */
+    .filter-container p {
+        text-align: center;
+        margin: 5px 0;
+    }
+    
+    /* Action buttons row in settings */
+    .filter-container td[colspan="4"] {
+        text-align: center;
+    }
+    
+    .filter-container td[colspan="4"] .btn,
+    .filter-container td[colspan="4"] .login-btn {
+        display: block;
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    /* Extra small adjustments */
+    .dash-body {
+        padding: 10px 8px;
+    }
+    
+    .sub-table tr {
+        padding: 12px;
+    }
+    
+    .sub-table td:last-child .btn,
+    .sub-table td:last-child .login-btn {
+        min-width: 100%;
+        font-size: 13px;
+    }
+    
+    .invoice-stats {
+        margin: 10px !important;
+    }
+    
+    .stat-card {
+        padding: 12px !important;
+    }
+    
+    .stat-card .stat-value {
+        font-size: 20px !important;
+    }
+    
+    /* Sort controls compact */
+    .sort-controls {
+        flex-direction: column;
+    }
+    
+    .sort-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* ========================================
+   ADMIN & DOCTOR COMPLETE MOBILE RESPONSIVE
+   ======================================== */
+
+/* Stats grid responsive */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+@media screen and (max-width: 768px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    
+    .stats-grid .stat-card {
+        padding: 15px !important;
+    }
+    
+    .stats-grid .stat-card p:first-child {
+        font-size: 11px !important;
+    }
+    
+    .stats-grid .stat-card p:last-child {
+        font-size: 22px !important;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats-grid .stat-card {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 15px !important;
+    }
+    
+    .stats-grid .stat-card p:first-child {
+        margin-bottom: 0 !important;
+    }
+    
+    .stats-grid .stat-card p:last-child {
+        font-size: 20px !important;
+    }
+}
+
+/* Tables with headers - mobile responsive card layout */
+@media screen and (max-width: 992px) {
+    .content-table-wrapper {
+        overflow-x: visible;
+    }
+    
+    .content-table-wrapper .abc.scroll {
+        overflow-x: visible;
+    }
+    
+    .content-table-wrapper .sub-table {
+        width: 100% !important;
+    }
+    
+    .content-table-wrapper .sub-table thead {
+        display: none;
+    }
+    
+    .content-table-wrapper .sub-table tbody tr {
+        display: block;
+        background: white;
+        border-radius: 12px;
+        padding: 15px;
+        margin-bottom: 12px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        border: 1px solid #e5e7eb;
+    }
+    
+    .content-table-wrapper .sub-table tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 0 !important;
+        border-bottom: 1px solid #f3f4f6;
+        text-align: right;
+    }
+    
+    .content-table-wrapper .sub-table tbody td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #374151;
+        text-align: left;
+        flex: 1;
+    }
+    
+    .content-table-wrapper .sub-table tbody td:last-child {
+        border-bottom: none;
+        padding-top: 15px !important;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    
+    .content-table-wrapper .sub-table tbody td:last-child::before {
+        display: none;
+    }
+}
+
+/* Action buttons in table cells - mobile */
+@media screen and (max-width: 768px) {
+    .content-table-wrapper .sub-table tbody td:last-child .btn,
+    .content-table-wrapper .sub-table tbody td:last-child .login-btn,
+    .content-table-wrapper .sub-table tbody td:last-child button {
+        flex: 1;
+        min-width: calc(50% - 5px);
+        text-align: center;
+        font-size: 12px;
+        padding: 10px 12px;
+    }
+    
+    .content-table-wrapper .sub-table tbody td:last-child a {
+        flex: 1;
+        min-width: calc(50% - 5px);
+    }
+    
+    .content-table-wrapper .sub-table tbody td:last-child a .btn,
+    .content-table-wrapper .sub-table tbody td:last-child a button {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .content-table-wrapper .sub-table tbody td:last-child .btn,
+    .content-table-wrapper .sub-table tbody td:last-child .login-btn,
+    .content-table-wrapper .sub-table tbody td:last-child button,
+    .content-table-wrapper .sub-table tbody td:last-child a {
+        min-width: 100%;
+        flex: 0 0 100%;
+    }
+}
+
+/* Search card improvements for mobile */
+@media screen and (max-width: 768px) {
+    .patient-page .search-card,
+    .admin-page .search-card,
+    .doctor-page .search-card {
+        padding: 18px;
+        border-radius: 12px;
+    }
+    
+    .patient-page .search-card h2,
+    .admin-page .search-card h2,
+    .doctor-page .search-card h2 {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+    
+    .patient-page .search-form,
+    .admin-page .search-form,
+    .doctor-page .search-form {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .patient-page .search-form .search-input,
+    .admin-page .search-form .search-input,
+    .doctor-page .search-form .search-input {
+        width: 100% !important;
+        max-width: none !important;
+        min-width: unset !important;
+        flex: 0 0 auto !important;
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+    
+    .patient-page .search-form .search-btn,
+    .admin-page .search-form .search-btn,
+    .doctor-page .search-form .search-btn {
+        width: 100%;
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+    
+    .patient-page .search-form button[type="button"],
+    .admin-page .search-form button[type="button"],
+    .doctor-page .search-form button[type="button"] {
+        width: 100%;
+    }
+    
+    .patient-page .search-form a,
+    .admin-page .search-form a,
+    .doctor-page .search-form a {
+        width: 100%;
+    }
+    
+    .patient-page .search-form a button,
+    .admin-page .search-form a button,
+    .doctor-page .search-form a button {
+        width: 100%;
+    }
+}
+
+/* Content card and action bar mobile */
+@media screen and (max-width: 768px) {
+    .patient-page .content-card,
+    .admin-page .content-card,
+    .doctor-page .content-card {
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+    
+    .patient-page .content-card > div,
+    .admin-page .content-card > div,
+    .doctor-page .content-card > div {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 12px !important;
+    }
+    
+    .patient-page .section-title,
+    .admin-page .section-title,
+    .doctor-page .section-title {
+        font-size: 16px;
+        text-align: center;
+        justify-content: center;
+    }
+    
+    .patient-page .content-card a.login-btn,
+    .patient-page .content-card a.btn,
+    .admin-page .content-card a.login-btn,
+    .admin-page .content-card a.btn,
+    .doctor-page .content-card a.login-btn,
+    .doctor-page .content-card a.btn {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .patient-page .action-bar,
+    .admin-page .action-bar,
+    .doctor-page .action-bar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+    
+    .patient-page .action-bar .section-title,
+    .admin-page .action-bar .section-title,
+    .doctor-page .action-bar .section-title {
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+/* Dashboard welcome card mobile */
+@media screen and (max-width: 768px) {
+    .patient-dashboard,
+    .doctor-dashboard {
+        padding: 15px !important;
+    }
+    
+    .welcome-card {
+        padding: 25px 20px !important;
+        border-radius: 16px !important;
+        margin-bottom: 20px !important;
+    }
+    
+    .welcome-card h1 {
+        font-size: 24px !important;
+    }
+    
+    .welcome-card h3 {
+        font-size: 14px !important;
+    }
+    
+    .welcome-card p {
+        font-size: 13px !important;
+    }
+    
+    .dashboard-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .dashboard-header .page-title {
+        text-align: center;
+        font-size: 22px !important;
+    }
+    
+    .date-display {
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .patient-dashboard,
+    .doctor-dashboard {
+        padding: 10px !important;
+    }
+    
+    .welcome-card {
+        padding: 20px 15px !important;
+    }
+    
+    .welcome-card h1 {
+        font-size: 20px !important;
+    }
+    
+    .dashboard-header .page-title {
+        font-size: 18px !important;
+    }
+}
+
+/* Stats cards in dashboard mobile */
+@media screen and (max-width: 768px) {
+    .stats-grid-dashboard {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 10px !important;
+    }
+    
+    .stat-card-dashboard {
+        padding: 15px !important;
+    }
+    
+    .stat-card-dashboard .stat-icon {
+        width: 40px !important;
+        height: 40px !important;
+    }
+    
+    .stat-card-dashboard .stat-value {
+        font-size: 22px !important;
+    }
+    
+    .stat-card-dashboard .stat-label {
+        font-size: 11px !important;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .stats-grid-dashboard {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .stat-card-dashboard {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        padding: 12px 15px !important;
+    }
+    
+    .stat-card-dashboard .stat-icon {
+        order: 1;
+    }
+    
+    .stat-card-dashboard .stat-value {
+        font-size: 24px !important;
+        order: 3;
+    }
+    
+    .stat-card-dashboard .stat-label {
+        order: 2;
+        flex: 1;
+        margin-left: 12px;
+    }
+}
+
+/* Appointments list mobile */
+@media screen and (max-width: 768px) {
+    .appointments-section {
+        padding: 15px !important;
+    }
+    
+    .appointments-section h2 {
+        font-size: 16px !important;
+    }
+    
+    .appointment-item {
+        padding: 12px !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 10px !important;
+    }
+    
+    .appointment-item .appointment-info {
+        flex-direction: column !important;
+        gap: 8px !important;
+    }
+    
+    .appointment-item .appointment-actions {
+        width: 100%;
+    }
+    
+    .appointment-item .appointment-actions .btn,
+    .appointment-item .appointment-actions button {
+        width: 100%;
+    }
+}
+
+/* Quick actions mobile */
+@media screen and (max-width: 768px) {
+    .quick-actions {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 10px !important;
+    }
+    
+    .quick-action-btn {
+        padding: 15px 10px !important;
+        font-size: 12px !important;
+    }
+    
+    .quick-action-btn img {
+        width: 24px !important;
+        height: 24px !important;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .quick-actions {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .quick-action-btn {
+        flex-direction: row !important;
+        justify-content: flex-start !important;
+        gap: 12px !important;
+        padding: 12px 15px !important;
+    }
+}
+
+/* Modal responsive improvements */
+@media screen and (max-width: 768px) {
+    .modal-overlay {
+        padding: 15px;
+        align-items: flex-start;
+        padding-top: 50px;
+    }
+    
+    .modal {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        border-radius: 16px !important;
+    }
+    
+    .modal--sm,
+    .modal--md,
+    .modal--lg {
+        width: 100% !important;
+    }
+    
+    .modal__body {
+        padding: 20px !important;
+    }
+    
+    .modal__header {
+        padding: 15px 20px !important;
+    }
+    
+    .modal__title {
+        font-size: 18px !important;
+    }
+    
+    .modal__footer {
+        flex-direction: column !important;
+        gap: 10px !important;
+    }
+    
+    .modal__footer .modal-btn,
+    .modal__footer button,
+    .modal__footer a {
+        width: 100% !important;
+        text-align: center;
+    }
+    
+    .form-grid {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .info-row {
+        flex-direction: column !important;
+        gap: 5px !important;
+    }
+    
+    .info-row .info-label {
+        font-size: 12px !important;
+    }
+    
+    .info-row .info-value {
+        font-size: 14px !important;
+    }
+}
+
+/* Status badges mobile */
+@media screen and (max-width: 768px) {
+    .status-badge,
+    .status-btn,
+    .status-btn1,
+    .status-btn3 {
+        font-size: 11px !important;
+        padding: 4px 10px !important;
+    }
+}
+
+/* Doctor index page mobile improvements */
+@media screen and (max-width: 768px) {
+    .doctor-page .welcome-card,
+    .patient-page .welcome-card {
+        padding: 25px 20px;
+    }
+    
+    .doctor-page .stats-grid,
+    .patient-page .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .doctor-page .stats-grid,
+    .patient-page .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}

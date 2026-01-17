@@ -1,0 +1,253 @@
+body{
+    background-image: linear-gradient(135deg, rgba(16, 185, 129, 0.85) 0%, rgba(13, 150, 104, 0.9) 100%), url(../img/bg01.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+  }
+  
+.full-height {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.1) 50%, rgba(0, 0, 0, 0.3) 100%);
+    background-attachment: fixed;
+    max-height: 100vh;
+    height: 100vh;
+    position: relative;
+}
+table{
+    width: 100%;
+    padding-top: 5px;
+    
+}
+.heading-text{
+    color: white;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 63px;
+    margin-top: 15%;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.sub-text2{
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 17px;
+    line-height: 27px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 0;
+}
+
+
+.register-btn{
+    background-color: rgba(240, 248, 255, 0.589);
+    color: #345cc4;
+}
+
+
+.mp-logo{
+    color: white;
+    font-weight: bolder;
+    font-size: 20px;
+    padding-left: 20px;
+    animation: transitionIn-Y-over 0.5s;
+}
+
+.mp-logo-sub{
+    color: rgba(255, 255, 255, 0.733);
+    font-size: 12px;
+
+}
+
+
+.nav-item{
+    color: rgba(255, 255, 255, 0.671);
+    text-align: center;
+    font-size: 15px;
+    font-weight: 500;
+    animation: transitionIn-Y-over 0.5s;
+}
+
+.nav-item:hover{
+    color: #f0f0f0;
+
+}
+
+.footer-hashen{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    animation: transitionIn-Y-over 0.5s;
+}
+
+/* Responsive Styles - Tablet */
+@media screen and (max-width: 992px) {
+    .heading-text {
+        font-size: 32px;
+        line-height: 48px;
+        margin-top: 20%;
+        padding: 0 15px;
+    }
+    
+    .sub-text2 {
+        font-size: 15px;
+        line-height: 24px;
+        padding: 0 15px;
+    }
+    
+    .mp-logo {
+        font-size: 18px;
+    }
+    
+    .nav-item {
+        font-size: 14px;
+    }
+    
+    .footer-hashen {
+        left: 0;
+        font-size: 12px;
+    }
+}
+
+/* Responsive Styles - Mobile */
+@media screen and (max-width: 768px) {
+    table {
+        display: block;
+    }
+    
+    table tr {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+    }
+    
+    table td {
+        display: block;
+        width: auto !important;
+    }
+    
+    table tr:first-child {
+        padding: 10px 15px;
+        gap: 10px;
+        align-items: center;
+    }
+    
+    table tr:first-child td:first-child {
+        width: 100% !important;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    
+    .heading-text {
+        font-size: 28px;
+        line-height: 40px;
+        margin-top: 15%;
+        padding: 0 20px;
+    }
+    
+    .sub-text2 {
+        font-size: 14px;
+        line-height: 22px;
+        padding: 0 20px;
+    }
+    
+    .mp-logo {
+        font-size: 18px;
+        padding-left: 0;
+    }
+    
+    .mp-logo-sub {
+        display: none;
+    }
+    
+    .nav-item {
+        font-size: 13px;
+        padding: 8px 15px;
+        background: rgba(255,255,255,0.15);
+        border-radius: 20px;
+        margin: 0 5px;
+    }
+    
+    .nav-item img {
+        display: none;
+    }
+    
+    .footer-hashen {
+        left: 0;
+        font-size: 11px;
+        padding: 0 10px;
+    }
+    
+    .login-btn {
+        font-size: 14px !important;
+    }
+}
+
+/* Responsive Styles - Small Mobile */
+@media screen and (max-width: 576px) {
+    .heading-text {
+        font-size: 24px;
+        line-height: 36px;
+        margin-top: 20%;
+    }
+    
+    .sub-text2 {
+        font-size: 13px;
+        line-height: 21px;
+    }
+    
+    .mp-logo {
+        font-size: 16px;
+    }
+    
+    .nav-item {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+    
+    .footer-hashen {
+        font-size: 10px;
+    }
+    
+    .login-btn {
+        font-size: 13px !important;
+        padding: 8px 20px !important;
+    }
+}
+
+/* Extra Small Mobile */
+@media screen and (max-width: 400px) {
+    .heading-text {
+        font-size: 20px;
+        line-height: 30px;
+        margin-top: 25%;
+    }
+    
+    .sub-text2 {
+        font-size: 12px;
+        line-height: 19px;
+    }
+    
+    .mp-logo {
+        font-size: 14px;
+    }
+    
+    .nav-item {
+        font-size: 11px;
+        padding: 5px 10px;
+    }
+    
+    .footer-hashen {
+        font-size: 9px;
+    }
+}

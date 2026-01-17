@@ -1,0 +1,23 @@
+# PHP
+*.log
+*.cache
+vendor/
+composer.phar
+composer.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+
+# Environment variables (keep for reference but don't commit changes)

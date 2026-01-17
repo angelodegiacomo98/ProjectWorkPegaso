@@ -1,0 +1,14 @@
+Amministratore:
+
+    Email: admin@mediprenota.it
+    Password: 123
+
+Medico:
+
+    Email: marco.bianchi@mediprenota.it
+    Password: 123
+
+Paziente:
+
+    Email: giuseppe.verdi@email.it
+    Password: 123
